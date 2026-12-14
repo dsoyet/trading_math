@@ -1,11 +1,13 @@
 # Trading Math · 交易数学实验室
 
-[**阅读第二阶段报告**](REPORT_PHASE2.md) · [交易观念检验](PRINCIPLES.md) · [定理与证明](THEOREMS.md) · [反例](COUNTEREXAMPLES.md)
+[**阅读第三阶段报告**](REPORT_PHASE3.md) · [第二阶段报告](REPORT_PHASE2.md) · [交易观念检验](PRINCIPLES.md) · [定理与证明](THEOREMS.md) · [反例](COUNTEREXAMPLES.md)
 
 在已知整条人工价格路径时，禁止一种交易行为会损失多少最优收益？研究比较共同时间偏移、费用和账户约束下的最优解与近优解。历史全知结果不代表因果策略的交易能力。
 
 - [模型定义](RESEARCH.md)、[账户约束](CONSTRAINTS.md) 与 [待检验猜想](CONJECTURES.md)
 - [实验发现](FINDINGS.md)、[逐项结果](results/phase2/)、[复现顺序](RESEARCH_LOG.md)
 - [项目状态与验证](STATUS.md) 和 [开放问题](QUESTIONS.md)
+
+- [统一框架](FRAMEWORK.md)、[行为机制](MECHANISMS.md)、[完备性评价](COMPLETENESS.md) 和 [第三阶段人工证据](results/phase3/)
 
 仅收录人工行情。实验编号沿用研究记录，编号不连续。

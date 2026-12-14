@@ -1,0 +1,5 @@
+kind,pct,plans,falsepass,falsereject,gain,onlyL,onlyD,jointonly,needboth,coarseMiss,Lmiss,Dmiss,Tmiss,Tshort
+independent,0,6016,32,712,17,4,9,4,7,11,10,7,8,11
+independent,1,6016,22,726,17,4,6,7,8,11,10,7,6,11
+joint,0,52096,497,3566,44,10,22,12,26,27,23,19,15,25
+joint,1,52096,447,4025,39,10,19,11,25,23,20,15,8,17
