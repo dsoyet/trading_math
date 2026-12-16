@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1200" viewBox="0 0 1440 1200">
+<rect x="0" y="0" width="1440" height="1200" rx="4" fill="#f2f5f7"/>
+<g font-family="Arial, Microsoft YaHei, sans-serif">
+<text x="46" y="55" fill="#20364b" font-size="33" text-anchor="start">价格、时间与仓位管理    /    何时必须减仓再回补？</text>
+<text x="46" y="92" fill="#20364b" font-size="20" text-anchor="start">同一终点 +84，途中可能回撤 32 或继续上涨 4。禁止在 128 期内回补时，峰值保护的机会成本取决于回撤预算。</text>
+<rect x="40" y="124" width="663" height="502" rx="4" fill="white"/>
+<rect x="733" y="124" width="663" height="502" rx="4" fill="white"/>
+<rect x="40" y="653" width="663" height="502" rx="4" fill="white"/>
+<rect x="733" y="653" width="663" height="502" rx="4" fill="white"/>
+<text x="66" y="171" fill="#20364b" font-size="24" text-anchor="start">01   峰值回撤上限与保证净利</text>
+<polyline points="128,550 644,550" stroke="#d4dfe3" fill="none" stroke-width="1"/>
+<text x="114" y="556" fill="#617383" font-size="16" text-anchor="end">400</text>
+<polyline points="128,500 644,500" stroke="#d4dfe3" fill="none" stroke-width="1"/>
+<text x="114" y="506" fill="#617383" font-size="16" text-anchor="end">450</text>
+<polyline points="128,450 644,450" stroke="#d4dfe3" fill="none" stroke-width="1"/>
+<text x="114" y="456" fill="#617383" font-size="16" text-anchor="end">500</text>
+<polyline points="128,400 644,400" stroke="#d4dfe3" fill="none" stroke-width="1"/>
+<text x="114" y="406" fill="#617383" font-size="16" text-anchor="end">550</text>
+<polyline points="128,350 644,350" stroke="#d4dfe3" fill="none" stroke-width="1"/>
+<text x="114" y="356" fill="#617383" font-size="16" text-anchor="end">600</text>
+<polyline points="128,300 644,300" stroke="#d4dfe3" fill="none" stroke-width="1"/>
+<text x="114" y="306" fill="#617383" font-size="16" text-anchor="end">650</text>
+<circle cx="155" cy="342" r="5" fill="#08756f"/>
+<text x="155" y="329" fill="#08756f" font-size="16" text-anchor="middle">608</text>
+<text x="155" y="583" fill="#617383" font-size="17" text-anchor="middle">10%</text>
+<circle cx="247" cy="330" r="5" fill="#08756f"/>
+<text x="247" y="317" fill="#08756f" font-size="16" text-anchor="middle">620</text>
+<text x="247" y="583" fill="#617383" font-size="17" text-anchor="middle">20%</text>
+<circle cx="339" cy="318" r="5" fill="#08756f"/>
+<text x="339" y="305" fill="#08756f" font-size="16" text-anchor="middle">632</text>
+<text x="339" y="583" fill="#617383" font-size="17" text-anchor="middle">30%</text>
+<circle cx="431" cy="306" r="5" fill="#08756f"/>
+<text x="431" y="293" fill="#08756f" font-size="16" text-anchor="middle">644</text>
+<text x="431" y="583" fill="#617383" font-size="17" text-anchor="middle">40%</text>
+<circle cx="523" cy="294" r="5" fill="#08756f"/>
+<text x="523" y="281" fill="#08756f" font-size="16" text-anchor="middle">656</text>
+<text x="523" y="583" fill="#617383" font-size="17" text-anchor="middle">50%</text>
+<circle cx="615" cy="294" r="5" fill="#08756f"/>
+<text x="615" y="281" fill="#08756f" font-size="16" text-anchor="middle">656</text>
+<text x="615" y="583" fill="#617383" font-size="17" text-anchor="middle">60%</text>
+<polyline points="155,342 247,330 339,318 431,306 523,294 615,294" stroke="#08756f" fill="none" stroke-width="3"/>
+<circle cx="155" cy="534" r="5" fill="#b3471f"/>
+<text x="155" y="558" fill="#b3471f" font-size="16" text-anchor="middle">416</text>
+<circle cx="247" cy="474" r="5" fill="#b3471f"/>
+<text x="247" y="498" fill="#b3471f" font-size="16" text-anchor="middle">476</text>
+<circle cx="339" cy="414" r="5" fill="#b3471f"/>
+<text x="339" y="438" fill="#b3471f" font-size="16" text-anchor="middle">536</text>
+<circle cx="431" cy="354" r="5" fill="#b3471f"/>
+<text x="431" y="378" fill="#b3471f" font-size="16" text-anchor="middle">596</text>
+<circle cx="523" cy="294" r="5" fill="#b3471f"/>
+<text x="523" y="318" fill="#b3471f" font-size="16" text-anchor="middle">656</text>
+<circle cx="615" cy="294" r="5" fill="#b3471f"/>
+<text x="615" y="318" fill="#b3471f" font-size="16" text-anchor="middle">656</text>
+<polyline points="155,534 247,474 339,414 431,354 523,294 615,294" stroke="#b3471f" fill="none" stroke-width="3"/>
+<text x="70" y="214" fill="#08756f" font-size="18" text-anchor="start">允许回补</text>
+<text x="205" y="214" fill="#b3471f" font-size="18" text-anchor="start">禁止快速回补</text>
+<text x="70" y="249" fill="#617383" font-size="17" text-anchor="start">本金保护两组均为 656。初始权益为 200。</text>
+<text x="760" y="171" fill="#20364b" font-size="24" text-anchor="start">02   到达同一不利价位 −12 时的仓位</text>
+<text x="760" y="212" fill="#20364b" font-size="18" text-anchor="start">B 价格</text>
+<text x="890" y="212" fill="#b3471f" font-size="18" text-anchor="start">C 时间</text>
+<text x="1020" y="212" fill="#08756f" font-size="18" text-anchor="start">D 双约束</text>
+<polyline points="809,538 1330,538" stroke="#d4dfe3" fill="none" stroke-width="1"/>
+<text x="796" y="544" fill="#617383" font-size="16" text-anchor="end">0</text>
+<polyline points="809,474 1330,474" stroke="#d4dfe3" fill="none" stroke-width="1"/>
+<text x="796" y="480" fill="#617383" font-size="16" text-anchor="end">2</text>
+<polyline points="809,410 1330,410" stroke="#d4dfe3" fill="none" stroke-width="1"/>
+<text x="796" y="416" fill="#617383" font-size="16" text-anchor="end">4</text>
+<polyline points="809,346 1330,346" stroke="#d4dfe3" fill="none" stroke-width="1"/>
+<text x="796" y="352" fill="#617383" font-size="16" text-anchor="end">6</text>
+<polyline points="809,282 1330,282" stroke="#d4dfe3" fill="none" stroke-width="1"/>
+<text x="796" y="288" fill="#617383" font-size="16" text-anchor="end">8</text>
+<circle cx="842" cy="282" r="5" fill="#20364b"/>
+<circle cx="987" cy="282" r="5" fill="#20364b"/>
+<circle cx="1132" cy="282" r="5" fill="#20364b"/>
+<circle cx="1277" cy="282" r="5" fill="#20364b"/>
+<polyline points="842,282 987,282 1132,282 1277,282" stroke="#20364b" fill="none" stroke-width="3"/>
+<circle cx="850" cy="474" r="5" fill="#b3471f"/>
+<text x="850" y="575" fill="#617383" font-size="17" text-anchor="middle">256</text>
+<circle cx="995" cy="346" r="5" fill="#b3471f"/>
+<text x="995" y="575" fill="#617383" font-size="17" text-anchor="middle">512</text>
+<circle cx="1140" cy="282" r="5" fill="#b3471f"/>
+<text x="1140" y="575" fill="#617383" font-size="17" text-anchor="middle">768</text>
+<circle cx="1285" cy="282" r="5" fill="#b3471f"/>
+<text x="1285" y="575" fill="#617383" font-size="17" text-anchor="middle">1024</text>
+<polyline points="850,474 995,346 1140,282 1285,282" stroke="#b3471f" fill="none" stroke-width="3"/>
+<circle cx="858" cy="410" r="5" fill="#08756f"/>
+<circle cx="1003" cy="346" r="5" fill="#08756f"/>
+<circle cx="1148" cy="282" r="5" fill="#08756f"/>
+<circle cx="1293" cy="282" r="5" fill="#08756f"/>
+<polyline points="858,410 1003,346 1148,282 1293,282" stroke="#08756f" fill="none" stroke-width="3"/>
+<text x="760" y="607" fill="#617383" font-size="16" text-anchor="start">横轴为到达期数，曲线横向微移以显示并列值。</text>
+<text x="66" y="699" fill="#20364b" font-size="24" text-anchor="start">03   A 与 F 的选择边界</text>
+<text x="66" y="738" fill="#617383" font-size="17" text-anchor="start">各格为 A / F。列为启动偏移半径，行为速度误差。</text>
+<text x="191" y="792" fill="#20364b" font-size="18" text-anchor="middle">0</text>
+<text x="125" y="847" fill="#617383" font-size="17" text-anchor="end">±0%</text>
+<rect x="141" y="808" width="100" height="65" rx="4" fill="#c3e9e3"/>
+<text x="191" y="847" fill="#20364b" font-size="16" text-anchor="middle">240 / 284</text>
+<text x="125" y="923" fill="#617383" font-size="17" text-anchor="end">±25%</text>
+<rect x="141" y="884" width="100" height="65" rx="4" fill="#c3e9e3"/>
+<text x="191" y="923" fill="#20364b" font-size="16" text-anchor="middle">32 / 100</text>
+<text x="125" y="999" fill="#617383" font-size="17" text-anchor="end">±50%</text>
+<rect x="141" y="960" width="100" height="65" rx="4" fill="#c3e9e3"/>
+<text x="191" y="999" fill="#20364b" font-size="16" text-anchor="middle">0 / 76</text>
+<text x="298" y="792" fill="#20364b" font-size="18" text-anchor="middle">64</text>
+<rect x="248" y="808" width="100" height="65" rx="4" fill="#fce1cf"/>
+<text x="298" y="847" fill="#20364b" font-size="16" text-anchor="middle">184 / 152</text>
+<rect x="248" y="884" width="100" height="65" rx="4" fill="#c3e9e3"/>
+<text x="298" y="923" fill="#20364b" font-size="16" text-anchor="middle">32 / 72</text>
+<rect x="248" y="960" width="100" height="65" rx="4" fill="#c3e9e3"/>
+<text x="298" y="999" fill="#20364b" font-size="16" text-anchor="middle">0 / 8</text>
+<text x="405" y="792" fill="#20364b" font-size="18" text-anchor="middle">128</text>
+<rect x="355" y="808" width="100" height="65" rx="4" fill="#c3e9e3"/>
+<text x="405" y="847" fill="#20364b" font-size="16" text-anchor="middle">128 / 136</text>
+<rect x="355" y="884" width="100" height="65" rx="4" fill="#c3e9e3"/>
+<text x="405" y="923" fill="#20364b" font-size="16" text-anchor="middle">32 / 72</text>
+<rect x="355" y="960" width="100" height="65" rx="4" fill="#e9edf1"/>
+<text x="405" y="999" fill="#20364b" font-size="16" text-anchor="middle">0 / 0</text>
+<text x="512" y="792" fill="#20364b" font-size="18" text-anchor="middle">192</text>
+<rect x="462" y="808" width="100" height="65" rx="4" fill="#c3e9e3"/>
+<text x="512" y="847" fill="#20364b" font-size="16" text-anchor="middle">72 / 86</text>
+<rect x="462" y="884" width="100" height="65" rx="4" fill="#c3e9e3"/>
+<text x="512" y="923" fill="#20364b" font-size="16" text-anchor="middle">32 / 64</text>
+<rect x="462" y="960" width="100" height="65" rx="4" fill="#e9edf1"/>
+<text x="512" y="999" fill="#20364b" font-size="16" text-anchor="middle">0 / 0</text>
+<text x="619" y="792" fill="#20364b" font-size="18" text-anchor="middle">256</text>
+<rect x="569" y="808" width="100" height="65" rx="4" fill="#c3e9e3"/>
+<text x="619" y="847" fill="#20364b" font-size="16" text-anchor="middle">16 / 86</text>
+<rect x="569" y="884" width="100" height="65" rx="4" fill="#c3e9e3"/>
+<text x="619" y="923" fill="#20364b" font-size="16" text-anchor="middle">16 / 64</text>
+<rect x="569" y="960" width="100" height="65" rx="4" fill="#e9edf1"/>
+<text x="619" y="999" fill="#20364b" font-size="16" text-anchor="middle">0 / 0</text>
+<text x="69" y="1085" fill="#b3471f" font-size="18" text-anchor="start">橙色 A 更高</text>
+<text x="250" y="1085" fill="#08756f" font-size="18" text-anchor="start">青色 F 更高</text>
+<text x="430" y="1085" fill="#617383" font-size="18" text-anchor="start">灰色 两者均为零</text>
+<text x="69" y="1126" fill="#617383" font-size="16" text-anchor="start">无账户下限，基准为先逆行后反弹的 wave。</text>
+<text x="760" y="699" fill="#20364b" font-size="24" text-anchor="start">04   反弹与反转下的反馈保证净利</text>
+<text x="760" y="740" fill="#617383" font-size="17" text-anchor="start">浅色为反弹或延续，深色为再加入反转可能。</text>
+<text x="772" y="797" fill="#20364b" font-size="18" text-anchor="start">A</text>
+<rect x="815" y="777" width="256" height="14" rx="4" fill="#96d2c9"/>
+<text x="1079" y="790" fill="#20364b" font-size="15" text-anchor="start">256</text>
+<rect x="815" y="794" width="1" height="14" rx="4" fill="#08756f"/>
+<text x="823" y="807" fill="#20364b" font-size="15" text-anchor="start">0</text>
+<text x="772" y="845" fill="#20364b" font-size="18" text-anchor="start">B</text>
+<rect x="815" y="825" width="64" height="14" rx="4" fill="#96d2c9"/>
+<text x="887" y="838" fill="#20364b" font-size="15" text-anchor="start">64</text>
+<rect x="815" y="842" width="1" height="14" rx="4" fill="#08756f"/>
+<text x="823" y="855" fill="#20364b" font-size="15" text-anchor="start">0</text>
+<text x="772" y="893" fill="#20364b" font-size="18" text-anchor="start">C</text>
+<rect x="815" y="873" width="224" height="14" rx="4" fill="#96d2c9"/>
+<text x="1047" y="886" fill="#20364b" font-size="15" text-anchor="start">224</text>
+<rect x="815" y="890" width="1" height="14" rx="4" fill="#08756f"/>
+<text x="823" y="903" fill="#20364b" font-size="15" text-anchor="start">0</text>
+<text x="772" y="941" fill="#20364b" font-size="18" text-anchor="start">D</text>
+<rect x="815" y="921" width="64" height="14" rx="4" fill="#96d2c9"/>
+<text x="887" y="934" fill="#20364b" font-size="15" text-anchor="start">64</text>
+<rect x="815" y="938" width="1" height="14" rx="4" fill="#08756f"/>
+<text x="823" y="951" fill="#20364b" font-size="15" text-anchor="start">0</text>
+<text x="772" y="989" fill="#20364b" font-size="18" text-anchor="start">E</text>
+<rect x="815" y="969" width="64" height="14" rx="4" fill="#96d2c9"/>
+<text x="887" y="982" fill="#20364b" font-size="15" text-anchor="start">64</text>
+<rect x="815" y="986" width="32" height="14" rx="4" fill="#08756f"/>
+<text x="855" y="999" fill="#20364b" font-size="15" text-anchor="start">32</text>
+<text x="772" y="1037" fill="#20364b" font-size="18" text-anchor="start">F</text>
+<rect x="815" y="1017" width="92" height="14" rx="4" fill="#96d2c9"/>
+<text x="915" y="1030" fill="#20364b" font-size="15" text-anchor="start">92</text>
+<rect x="815" y="1034" width="32" height="14" rx="4" fill="#08756f"/>
+<text x="855" y="1047" fill="#20364b" font-size="15" text-anchor="start">32</text>
+<text x="772" y="1085" fill="#20364b" font-size="18" text-anchor="start">U</text>
+<rect x="815" y="1065" width="428" height="14" rx="4" fill="#96d2c9"/>
+<text x="1251" y="1078" fill="#20364b" font-size="15" text-anchor="start">428</text>
+<rect x="815" y="1082" width="128" height="14" rx="4" fill="#08756f"/>
+<text x="951" y="1095" fill="#20364b" font-size="15" text-anchor="start">128</text>
+<text x="760" y="1130" fill="#617383" font-size="16" text-anchor="start">U 为同一信息条件下的自由管理上界。</text>
+</g></svg>
