@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1200" viewBox="0 0 1440 1200">
+<rect x="0" y="0" width="1440" height="1200" rx="10" fill="#eff4f7"/>
+<g font-family="Microsoft YaHei, Arial, sans-serif">
+<text x="44" y="52" font-size="32" fill="#1b344a" text-anchor="start">全部机会  ·  未确认计零与空仓</text>
+<text x="44" y="89" font-size="19" fill="#1b344a" text-anchor="start">固定持有 16 格   /   横轴为最大误差 K   /   实线含提前与延迟，虚线仅含零及延迟</text>
+<polyline points="1010,49 1065,49" fill="none" stroke="#1263a1" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="1010,71 1065,71" fill="none" stroke="#1263a1" stroke-width="4" stroke-dasharray="7 5" stroke-linejoin="round"/>
+<text x="1078" y="67" font-size="22" fill="#1263a1" text-anchor="start">左侧</text>
+<polyline points="1210,49 1265,49" fill="none" stroke="#c44818" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="1210,71 1265,71" fill="none" stroke="#c44818" stroke-width="4" stroke-dasharray="7 5" stroke-linejoin="round"/>
+<text x="1278" y="67" font-size="22" fill="#c44818" text-anchor="start">右侧</text>
+<rect x="36" y="115" width="674" height="326" rx="10" fill="#ffffff"/>
+<text x="60" y="151" font-size="21" fill="#1b344a" text-anchor="start">独立高斯    /    胜率（%）</text>
+<polyline points="114,392.0 674,392.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="397.0" font-size="15" fill="#486377" text-anchor="end">20.0</text>
+<polyline points="114,339.5 674,339.5" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="344.5" font-size="15" fill="#486377" text-anchor="end">27.5</text>
+<polyline points="114,287.0 674,287.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="292.0" font-size="15" fill="#486377" text-anchor="end">35.0</text>
+<polyline points="114,234.5 674,234.5" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="239.5" font-size="15" fill="#486377" text-anchor="end">42.5</text>
+<polyline points="114,182.0 674,182.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="187.0" font-size="15" fill="#486377" text-anchor="end">50.0</text>
+<text x="114" y="420" font-size="16" fill="#486377" text-anchor="middle">0</text>
+<text x="254" y="420" font-size="16" fill="#486377" text-anchor="middle">4</text>
+<text x="394" y="420" font-size="16" fill="#486377" text-anchor="middle">8</text>
+<text x="534" y="420" font-size="16" fill="#486377" text-anchor="middle">12</text>
+<text x="674" y="420" font-size="16" fill="#486377" text-anchor="middle">16</text>
+<polyline points="114,191.7 149,207.31 184,221.62 219,233.67 254,246.08 289,253.43 324,258.45 359,262.63 394,265.19 429,267.52 464,269.62 499,271.45 534,273.12 569,274.28 604,275.46 639,276.31 674,276.95" fill="none" stroke="#1263a1" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="114,191.7 149,193.54 184,194.85 219,195.76 254,195.83 289,195.14 324,195.0 359,195.46 394,195.33 429,195.49 464,196.24 499,197.0 534,197.55 569,197.83 604,198.17 639,198.32 674,197.97" fill="none" stroke="#1263a1" stroke-width="3.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<polyline points="114,388.15 149,371.84 184,364.28 219,362.21 254,362.03 289,363.34 324,365.5 359,368.51 394,371.76 429,374.76 464,377.14 499,378.95 534,380.58 569,381.88 604,383.19 639,384.17 674,385.08" fill="none" stroke="#c44818" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="114,388.15 149,385.97 184,385.24 219,385.4 254,385.64 289,385.85 324,386.11 359,386.39 394,386.91 429,387.37 464,387.34 499,387.05 534,386.84 569,386.46 604,386.42 639,386.17 674,385.92" fill="none" stroke="#c44818" stroke-width="3.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<rect x="730" y="115" width="674" height="326" rx="10" fill="#ffffff"/>
+<text x="754" y="151" font-size="21" fill="#1b344a" text-anchor="start">独立高斯    /    平均净收益</text>
+<polyline points="808,392.0 1368,392.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="397.0" font-size="15" fill="#486377" text-anchor="end">-1.50</text>
+<polyline points="808,339.5 1368,339.5" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="344.5" font-size="15" fill="#486377" text-anchor="end">-1.00</text>
+<polyline points="808,287.0 1368,287.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="292.0" font-size="15" fill="#486377" text-anchor="end">-0.50</text>
+<polyline points="808,234.5 1368,234.5" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="239.5" font-size="15" fill="#486377" text-anchor="end">0.00</text>
+<polyline points="808,182.0 1368,182.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="187.0" font-size="15" fill="#486377" text-anchor="end">0.50</text>
+<text x="808" y="420" font-size="16" fill="#486377" text-anchor="middle">0</text>
+<text x="948" y="420" font-size="16" fill="#486377" text-anchor="middle">4</text>
+<text x="1088" y="420" font-size="16" fill="#486377" text-anchor="middle">8</text>
+<text x="1228" y="420" font-size="16" fill="#486377" text-anchor="middle">12</text>
+<text x="1368" y="420" font-size="16" fill="#486377" text-anchor="middle">16</text>
+<polyline points="808,250.44 843,274.37 878,293.05 913,311.13 948,328.67 983,339.94 1018,347.37 1053,352.88 1088,356.99 1123,360.19 1158,362.9 1193,365.19 1228,367.18 1263,368.76 1298,370.26 1333,371.43 1368,372.64" fill="none" stroke="#1263a1" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="808,250.44 843,252.78 878,253.56 913,254.28 948,254.86 983,255.54 1018,255.9 1053,256.17 1088,255.95 1123,256.02 1158,256.31 1193,256.69 1228,257.12 1263,257.47 1298,258.01 1333,258.41 1368,258.81" fill="none" stroke="#1263a1" stroke-width="3.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<polyline points="808,247.31 843,225.33 878,215.96 913,212.84 948,213.05 983,215.16 1018,218.48 1053,222.41 1088,226.38 1123,229.94 1158,233.07 1193,235.65 1228,237.82 1263,239.84 1298,241.57 1333,243.02 1368,244.31" fill="none" stroke="#c44818" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="808,247.31 843,246.86 878,246.25 913,246.39 948,246.41 983,246.44 1018,246.62 1053,246.7 1088,246.98 1123,247.02 1158,247.06 1193,246.98 1228,246.98 1263,247.11 1298,247.22 1333,247.13 1368,247.09" fill="none" stroke="#c44818" stroke-width="3.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<rect x="36" y="457" width="674" height="326" rx="10" fill="#ffffff"/>
+<text x="60" y="493" font-size="21" fill="#1b344a" text-anchor="start">正自相关    /    胜率（%）</text>
+<polyline points="114,734.0 674,734.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="739.0" font-size="15" fill="#486377" text-anchor="end">15.0</text>
+<polyline points="114,681.5 674,681.5" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="686.5" font-size="15" fill="#486377" text-anchor="end">23.8</text>
+<polyline points="114,629.0 674,629.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="634.0" font-size="15" fill="#486377" text-anchor="end">32.5</text>
+<polyline points="114,576.5 674,576.5" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="581.5" font-size="15" fill="#486377" text-anchor="end">41.2</text>
+<polyline points="114,524.0 674,524.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="529.0" font-size="15" fill="#486377" text-anchor="end">50.0</text>
+<text x="114" y="762" font-size="16" fill="#486377" text-anchor="middle">0</text>
+<text x="254" y="762" font-size="16" fill="#486377" text-anchor="middle">4</text>
+<text x="394" y="762" font-size="16" fill="#486377" text-anchor="middle">8</text>
+<text x="534" y="762" font-size="16" fill="#486377" text-anchor="middle">12</text>
+<text x="674" y="762" font-size="16" fill="#486377" text-anchor="middle">16</text>
+<polyline points="114,563.49 149,570.32 184,578.7 219,587.04 254,594.7 289,600.71 324,605.15 359,608.48 394,611.05 429,612.75 464,614.04 499,615.17 534,616.17 569,616.61 604,616.78 639,616.87 674,616.61" fill="none" stroke="#1263a1" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="114,563.49 149,558.04 184,555.15 219,553.22 254,551.52 289,550.92 324,549.95 359,548.97 394,548.03 429,546.92 464,545.92 499,545.2 534,544.54 569,543.73 604,543.03 639,542.47 674,541.99" fill="none" stroke="#1263a1" stroke-width="3.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<polyline points="114,703.19 149,697.22 184,694.21 219,692.96 254,693.13 289,694.39 324,696.33 359,698.44 394,700.83 429,703.29 464,705.39 499,706.92 534,708.59 569,710.22 604,711.59 639,712.79 674,713.96" fill="none" stroke="#c44818" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="114,703.19 149,706.01 184,708.3 219,709.69 254,710.72 289,711.39 324,712.21 359,712.68 394,713.18 429,713.52 464,713.76 499,713.72 534,714.05 569,714.47 604,714.78 639,715.03 674,715.33" fill="none" stroke="#c44818" stroke-width="3.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<rect x="730" y="457" width="674" height="326" rx="10" fill="#ffffff"/>
+<text x="754" y="493" font-size="21" fill="#1b344a" text-anchor="start">正自相关    /    平均净收益</text>
+<polyline points="808,734.0 1368,734.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="739.0" font-size="15" fill="#486377" text-anchor="end">-3.00</text>
+<polyline points="808,681.5 1368,681.5" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="686.5" font-size="15" fill="#486377" text-anchor="end">-2.00</text>
+<polyline points="808,629.0 1368,629.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="634.0" font-size="15" fill="#486377" text-anchor="end">-1.00</text>
+<polyline points="808,576.5 1368,576.5" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="581.5" font-size="15" fill="#486377" text-anchor="end">0.00</text>
+<polyline points="808,524.0 1368,524.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="529.0" font-size="15" fill="#486377" text-anchor="end">1.00</text>
+<text x="808" y="762" font-size="16" fill="#486377" text-anchor="middle">0</text>
+<text x="948" y="762" font-size="16" fill="#486377" text-anchor="middle">4</text>
+<text x="1088" y="762" font-size="16" fill="#486377" text-anchor="middle">8</text>
+<text x="1228" y="762" font-size="16" fill="#486377" text-anchor="middle">12</text>
+<text x="1368" y="762" font-size="16" fill="#486377" text-anchor="middle">16</text>
+<polyline points="808,643.64 843,651.77 878,660.34 913,669.14 948,677.71 983,684.15 1018,688.7 1053,692.02 1088,694.57 1123,696.54 1158,697.9 1193,698.85 1228,699.58 1263,700.0 1298,700.23 1333,700.19 1368,699.79" fill="none" stroke="#1263a1" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="808,643.64 843,636.31 878,630.74 913,626.29 948,622.69 983,619.86 1018,617.2 1053,614.73 1088,612.65 1123,610.81 1158,609.03 1193,607.41 1228,605.95 1263,604.66 1298,603.59 1333,602.72 1368,602.1" fill="none" stroke="#1263a1" stroke-width="3.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<polyline points="808,563.43 843,557.0 878,553.82 913,552.86 948,553.5 983,555.07 1018,557.28 1053,559.74 1088,562.24 1123,564.61 1158,566.76 1193,568.64 1228,570.31 1263,571.83 1298,573.23 1333,574.56 1368,575.96" fill="none" stroke="#c44818" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="808,563.43 843,566.91 878,569.35 913,571.14 948,572.63 983,573.79 1018,574.71 1053,575.42 1088,576.02 1123,576.53 1158,577.06 1193,577.55 1228,578.03 1263,578.47 1298,578.88 1333,579.25 1368,579.59" fill="none" stroke="#c44818" stroke-width="3.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<rect x="36" y="799" width="674" height="326" rx="10" fill="#ffffff"/>
+<text x="60" y="835" font-size="21" fill="#1b344a" text-anchor="start">负自相关    /    胜率（%）</text>
+<polyline points="114,1076.0 674,1076.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="1081.0" font-size="15" fill="#486377" text-anchor="end">15.0</text>
+<polyline points="114,1023.5 674,1023.5" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="1028.5" font-size="15" fill="#486377" text-anchor="end">23.8</text>
+<polyline points="114,971.0 674,971.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="976.0" font-size="15" fill="#486377" text-anchor="end">32.5</text>
+<polyline points="114,918.5 674,918.5" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="923.5" font-size="15" fill="#486377" text-anchor="end">41.2</text>
+<polyline points="114,866.0 674,866.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="101" y="871.0" font-size="15" fill="#486377" text-anchor="end">50.0</text>
+<text x="114" y="1104" font-size="16" fill="#486377" text-anchor="middle">0</text>
+<text x="254" y="1104" font-size="16" fill="#486377" text-anchor="middle">4</text>
+<text x="394" y="1104" font-size="16" fill="#486377" text-anchor="middle">8</text>
+<text x="534" y="1104" font-size="16" fill="#486377" text-anchor="middle">12</text>
+<text x="674" y="1104" font-size="16" fill="#486377" text-anchor="middle">16</text>
+<polyline points="114,869.81 149,893.29 184,902.89 219,913.8 254,925.19 289,931.28 324,935.67 359,938.39 394,940.51 429,941.92 464,943.73 499,944.92 534,945.87 569,946.55 604,947.26 639,947.85 674,948.77" fill="none" stroke="#1263a1" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="114,869.81 149,875.99 184,876.06 219,877.02 254,878.05 289,879.08 324,878.87 359,878.8 394,878.55 429,878.32 464,878.44 499,878.08 534,877.81 569,877.45 604,877.16 639,877.24 674,877.56" fill="none" stroke="#1263a1" stroke-width="3.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<polyline points="114,1047.77 149,1030.95 184,1027.5 219,1025.14 254,1025.73 289,1026.26 324,1028.36 359,1030.61 394,1033.04 429,1035.35 464,1037.27 499,1039.07 534,1040.4 569,1041.61 604,1042.64 639,1043.64 674,1044.39" fill="none" stroke="#c44818" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="114,1047.77 149,1043.96 184,1044.54 219,1043.6 254,1043.9 289,1043.34 324,1043.42 359,1042.93 394,1042.94 429,1042.5 464,1042.32 499,1042.42 534,1042.32 569,1042.09 604,1042.11 639,1042.04 674,1042.19" fill="none" stroke="#c44818" stroke-width="3.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<rect x="730" y="799" width="674" height="326" rx="10" fill="#ffffff"/>
+<text x="754" y="835" font-size="21" fill="#1b344a" text-anchor="start">负自相关    /    平均净收益</text>
+<polyline points="808,1076.0 1368,1076.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="1081.0" font-size="15" fill="#486377" text-anchor="end">-1.50</text>
+<polyline points="808,1023.5 1368,1023.5" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="1028.5" font-size="15" fill="#486377" text-anchor="end">-1.00</text>
+<polyline points="808,971.0 1368,971.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="976.0" font-size="15" fill="#486377" text-anchor="end">-0.50</text>
+<polyline points="808,918.5 1368,918.5" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="923.5" font-size="15" fill="#486377" text-anchor="end">0.00</text>
+<polyline points="808,866.0 1368,866.0" fill="none" stroke="#d6e2e8" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="795" y="871.0" font-size="15" fill="#486377" text-anchor="end">0.50</text>
+<text x="808" y="1104" font-size="16" fill="#486377" text-anchor="middle">0</text>
+<text x="948" y="1104" font-size="16" fill="#486377" text-anchor="middle">4</text>
+<text x="1088" y="1104" font-size="16" fill="#486377" text-anchor="middle">8</text>
+<text x="1228" y="1104" font-size="16" fill="#486377" text-anchor="middle">12</text>
+<text x="1368" y="1104" font-size="16" fill="#486377" text-anchor="middle">16</text>
+<polyline points="808,922.38 843,953.55 878,968.43 913,983.31 948,999.34 983,1008.37 1018,1015.1 1053,1019.89 1088,1023.48 1123,1026.31 1158,1028.62 1193,1030.46 1228,1032.15 1263,1033.27 1298,1034.49 1333,1035.28 1368,1036.42" fill="none" stroke="#1263a1" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="808,922.38 843,930.24 878,930.58 913,931.28 948,931.73 983,932.11 1018,932.53 1053,932.89 1088,932.85 1123,933.0 1158,933.08 1193,932.85 1228,932.81 1263,932.51 1298,932.44 1333,932.49 1368,932.71" fill="none" stroke="#1263a1" stroke-width="3.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<polyline points="808,930.51 843,905.74 878,899.76 913,896.56 948,896.74 983,898.26 1018,901.16 1053,904.35 1088,907.53 1123,910.56 1158,913.12 1193,915.37 1228,917.39 1263,919.21 1298,920.69 1333,922.03 1368,922.91" fill="none" stroke="#c44818" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="808,930.51 843,924.59 878,924.53 913,922.9 948,922.57 983,922.23 1018,922.04 1053,921.55 1088,921.29 1123,921.0 1158,920.71 1193,920.67 1228,920.63 1263,920.5 1298,920.43 1333,920.17 1368,920.11" fill="none" stroke="#c44818" stroke-width="3.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<text x="45" y="1174" font-size="18" fill="#1b344a" text-anchor="start">冻结成交区间，逐偏移等权。提前是反事实压力测试。每幅图独立刻度，收益含双边费用。</text>
+</g></svg>
