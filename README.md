@@ -1,5 +1,7 @@
 # Trading Math · 交易数学实验室
 
+[**交易能力鲁棒性复审**](REPORT_REVIEW.md) · [逐号结论台账](results/review-ledger.csv) · [新增证明和反例](REVIEW_PROOFS.md) · [实验口径](REVIEW_DESIGN.md)
+
 [交易能力模拟集合与研究规范](CAPABILITY.md) · [Julia 示例](experiments/capability.jl) · [独立验证](test/capability.jl)
 
 [**左右侧入场的时间平移鲁棒性**](REPORT_SHIFT.md) · [时间与仓位补偿的边界](REPORT_COMPENSATION.md) · [入场精度、持仓时间与仓位补偿](REPORT_ENTRY.md) · [第三阶段报告](REPORT_PHASE3.md) · [第二阶段报告](REPORT_PHASE2.md) · [交易观念检验](PRINCIPLES.md) · [定理与证明](THEOREMS.md) · [反例](COUNTEREXAMPLES.md)
