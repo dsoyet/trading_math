@@ -1,6 +1,6 @@
 # Trading Math · 交易数学实验室
 
-[**阅读第三阶段报告**](REPORT_PHASE3.md) · [第二阶段报告](REPORT_PHASE2.md) · [交易观念检验](PRINCIPLES.md) · [定理与证明](THEOREMS.md) · [反例](COUNTEREXAMPLES.md)
+[**入场精度、持仓时间与仓位补偿**](REPORT_ENTRY.md) · [第三阶段报告](REPORT_PHASE3.md) · [第二阶段报告](REPORT_PHASE2.md) · [交易观念检验](PRINCIPLES.md) · [定理与证明](THEOREMS.md) · [反例](COUNTEREXAMPLES.md)
 
 在已知整条人工价格路径时，禁止一种交易行为会损失多少最优收益？研究比较共同时间偏移、费用和账户约束下的最优解与近优解。历史全知结果不代表因果策略的交易能力。
 
